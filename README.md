@@ -20,10 +20,10 @@ DSH 正式插件（bundle）：在 Web 界面快速切换整体主题、风格�
 1. 安装本包（bundle 层自动挂载，无需编辑配置文件）：
 
    ```bash
-   dsh plugin --profile web add D:\Dsh_work\dsh-theme-switcher
+   dsh plugin --profile web add https://github.com/Wenjin-111/dsh-theme-switcher.git
    ```
 
-   （profile 名按你的实际配置调整，例如 `demo`；也支持 `dsh plugin --profile web add <tarball>/<git地址>`）
+   （profile 名按你的实际配置调整，例如 `demo`；也支持 `dsh plugin --profile web add <tarball>/<本地路径>`）
 
 2. 重启网关：
 
